@@ -3,7 +3,8 @@
         This is header
     </header>
     <div>
-        <input type="text" v-model="inputQuery" />
+        <img class="thumbnail-image" src="@/assets/icon/icon_search.svg"/>
+        <input type="text" v-model="inputQuery" placeholder="Search by circle name, author, or tags..." />
         <catalog-component :data="filteredData" />
     </div>
 </div>
